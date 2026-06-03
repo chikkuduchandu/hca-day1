@@ -56,7 +56,7 @@ internal class Program
             Console.WriteLine(JsonConvert.SerializeObject(patient, Formatting.Indented));
                
         }
-
+        Console.WriteLine("hello !!");
         Console.WriteLine("debugging line");
         Console.WriteLine("Remaining 990 records were generated but not displayed.");
     }
